@@ -1,4 +1,4 @@
-'''num = 1
+num = 1
 while num <=20:
     print(num)
     num += 1
@@ -8,7 +8,7 @@ total = 0
 user_input = 0
 
 while user_input != -1:
-    user_input = int(input("Enter a number greater than 0 and I will added them up unitl you exit by using 0: "))
+    user_input = int(input("Enter a number greater than 0 and I will added them up unitl you exit by using -1: "))
 
     total += user_input
 
@@ -17,7 +17,7 @@ while user_input != -1:
 
 
 print("Thank you for using me")    
-'''
+
 
 word = "Karina"
 for i in word:
